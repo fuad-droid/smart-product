@@ -1,0 +1,35 @@
+Project Execution Log
+====================
+
+RUNNING: notebooks/00_eda.py
+========================================
+Working with category: All_Beauty
+Downloading All_Beauty from HuggingFace …
+
+RUNNING: notebooks/01_tabular_mlp.py
+========================================
+TensorFlow: 2.20.0
+Downloading All_Beauty from HuggingFace …
+
+RUNNING: notebooks/02_vision_cnn_transfer.py
+========================================
+TensorFlow: 2.20.0
+GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+Downloading All_Beauty from HuggingFace …
+
+RUNNING: notebooks/03_text_embeddings.py
+========================================
+Downloading All_Beauty from HuggingFace …
+
+RUNNING: notebooks/04_transformers.py
+========================================
+Downloading All_Beauty from HuggingFace …
+
+RUNNING: notebooks/05_llm_rag_finetune.py
+========================================
+OpenAI available: False
+Downloading All_Beauty from HuggingFace …
+
+RUNNING: notebooks/06_diffusion.py
+========================================
+Downloading All_Beauty from HuggingFace …
